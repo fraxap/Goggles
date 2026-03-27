@@ -17,10 +17,10 @@ $discard,site=pinterest.fr
 $discard,site=reddit.com
 $discard,site=snapchat.com
 
-$boost=3^,site=lefigaro.fr
-$boost=3^,site=la-croix.com
-$boost=3^,site=lepoint.fr
-$boost=3^,site=legrandcontinent.eu
-$boost=3^,site=revueconflits.com
-$boost=3^,site=afp.com
-$boost=3^,site=francetvinfo.fr
+$boost=3,site=lefigaro.fr
+$boost=3,site=la-croix.com
+$boost=3,site=lepoint.fr
+$boost=3,site=legrandcontinent.eu
+$boost=3,site=revueconflits.com
+$boost=3,site=afp.com
+$boost=3,site=francetvinfo.fr
