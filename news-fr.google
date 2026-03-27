@@ -1,0 +1,26 @@
+! name: Infos Francaises
+! description: Mise en avant des sites d'informations et exclusion de Wikipedia et des reseaux.
+! public: true
+! author: fraxap
+
+$discard,site=wikipedia.org
+$discard,site=fr.wikipedia.org
+$discard,site=en.wikipedia.org
+$discard,site=facebook.com
+$discard,site=twitter.com
+$discard,site=x.com
+$discard,site=instagram.com
+$discard,site=tiktok.com
+$discard,site=linkedin.com
+$discard,site=pinterest.com
+$discard,site=pinterest.fr
+$discard,site=reddit.com
+$discard,site=snapchat.com
+
+$boost=3^,site=lefigaro.fr
+$boost=3^,site=la-croix.com
+$boost=3^,site=lepoint.fr
+$boost=3^,site=legrandcontinent.eu
+$boost=3^,site=revueconflits.com
+$boost=3^,site=afp.com
+$boost=3^,site=francetvinfo.fr
